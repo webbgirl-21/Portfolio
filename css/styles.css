@@ -1,0 +1,318 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Keyboard&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Keyboard&family=Rubik+Doodle+Shadow&display=swap');
+
+body {
+    margin: 0;
+    background-color: #ACBDAC;
+    color: #303C36;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+main {
+    min-height: 70vh;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background-color: #F6F0E8 !important;
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    color: #303C36;
+    font-family: 'Sans Serif', serif;
+    font-size: 1.5rem;
+    font-weight: light;
+}
+
+.navbar-nav .nav-link {
+    color: #303C36;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #B87870;
+}
+
+.navbar-nav .nav-link.active {
+    color: #B87870;
+    font-weight: bold;
+}
+
+/* HEADINGS */
+
+h1,h2,h3 {
+    font-family: 'Playfair Display', serif;
+    color: #303C36;
+}
+
+/* BUTTONS */
+
+
+.portfolio-btn {
+    background-color: #B87870;
+    border-color: #B87870;
+    color: #F6F0E8;
+    border-radius: 30px;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #303C36;
+    border-color: #303C36;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+/* IMAGES */
+
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* FOOTER  */
+
+.site-footer {
+    padding: 2rem 0;
+    background-color:#303C36;
+    color:#F6F0E8;
+    text-align: center;
+}
+
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    background-image: url("../images/graphicarts.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 600px;
+}
+
+.hero-overlay {
+    background-color: rgba(246, 240, 232, 0.55);
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+
+}
+
+.hero-content {
+    max-width: 650px;
+    color: #303C36;
+}
+
+.hero-content h1 {
+    font-family: 'Rubik Doodle Shadow', serif;
+    font-size: 3.5rem;
+    color: #303C36;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+@media (max-width: 576px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-overlay {
+        display: flex;
+        min-height: 70vh;
+    
+    }
+}
+
+
+/* PROJECTS PAGE */
+
+.projects-intro {
+    background-color: #F6F0E8;
+    padding: 3rem 0 4rem;
+}
+
+.section-label {
+    color: #B87870;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 1rem;
+}
+
+.projects-title {
+    font-family: 'Rubik Doodle Shadow', serif;
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.projects-description {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+}
+
+.projects-section {
+    background-color: #ACBDAC;
+    padding: 4rem 0;
+}
+
+.project-card {
+    background-color: #F6F0E8;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card .card-img-top {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.project-card .card-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card .card-title {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 1rem;
+}
+
+.project-card .card-text {
+    line-height: 1.7;
+}
+
+.project-skills {
+    font-size: 0.9rem;
+    margin-top: auto;
+    margin-bottom: 1.25rem;
+}
+
+@media (max-width: 576px) {
+    .projects-title {
+        font-size: 2.5rem;
+    }
+
+    .projects-intro {
+        padding: 3.5rem 1rem;
+    }
+
+    .projects-section {
+        padding: 2.5rem 0;
+    }
+}
+
+
+/* ABOUT PAGE */
+
+.about-section {
+    background-color: #F6F0E8;
+    padding: 5rem 0;
+}
+
+.about-label {
+    color: #B87870;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.about-title {
+    font-family: 'Rubik Doodle Shadow', serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 1rem;
+}
+
+.about-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    margin-bottom: 1.5rem;
+}
+
+.about-section p {
+    color: #4D574F;
+    line-height: 1.9;
+}
+
+.about-image {
+    width: 100%;
+    max-width: 380px;
+    box-shadow: 12px 12px 0 #ACBDAC;
+}
+
+/* SKILLS SECTION */
+
+.skills-section {
+    background-color: #ACBDAC;
+    padding: 5rem 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 3rem;
+}
+
+.section-heading h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.section-heading p {
+    color: #303C36;
+}
+
+.skill-card {
+    background-color: #F6F0E8;
+    padding: 2rem 1.5rem;
+    border-radius: 12px;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(48, 60, 54, 0.12);
+}
+
+.skill-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+}
+
+.skill-card p {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+@media (max-width: 576px) {
+    .about-section,
+    .skills-section {
+        padding: 3rem 0;
+    }
+
+    .about-title {
+        font-size: 2.7rem;
+    }
+}
